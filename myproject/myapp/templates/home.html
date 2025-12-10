@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <style>
+       
+        body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top left, #1a001a, #000);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 70px;
+    color: #ff00ff;
+    text-shadow: 0 0 25px #ff00ff;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #ffb3ff;
+    font-weight: 500;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+button {
+    background: linear-gradient(135deg, #8a008a, #ff00ff);
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    width: 380px;
+    height: 80px;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff00ff, #ff66ff);
+    box-shadow: 0 0 35px rgba(255, 0, 255, 0.6);
+    transform: translateY(-4px);
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    line-height: 60px;
+}
+
+a:hover {
+    color: #fff;
+}
+
+
+    </style>
+</head>
+<body>
+    <h1>Registration</h1>
+    <div class="ms-5">
+    <h3>Select who you are....</h3>
+    
+    <button class="m-3"><a href="/tchrreg/">Teacher Registration</a></button>
+    <button class="m-3"><a href="/studreg/">Student Registration</a></button>
+    
+    </div>
+    <button><a href="/logout/">Back</a></button>
+
+</body>
+</html>

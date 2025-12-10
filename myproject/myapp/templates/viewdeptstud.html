@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a001f, #000000);
+            color: #f8f9fa;
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+        .page-title {
+            margin-top: 120px;
+            color: darkmagenta;
+            font-weight: 600;
+            text-shadow: 0 0 10px rgba(139, 0, 139, 0.6);
+            text-align: center;
+        }
+
+        .table-container {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(228, 217, 228, 0.25);
+            margin-top: 40px;
+            padding: 30px;
+            width: 85%;
+            max-width: 900px;
+            backdrop-filter: blur(6px);
+        }
+
+        th {
+            background-color: darkmagenta !important;
+            color: white !important;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            
+            background-color: rgba(139, 0, 139, 0.15) !important;
+            color: wheat !important;
+        }
+
+        tr:hover td {
+            background-color:white !important;
+            color:black !important;
+        }
+
+        .no-students {
+            font-size: 1.2rem;
+            color: #ccc;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn-custom {
+            background-color: darkmagenta;
+            color: white;
+            border: none;
+            font-weight: 500;
+            border-radius: 10px;
+            padding: 10px 30px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-custom:hover {
+            background-color: white;
+            color: darkmagenta;
+            box-shadow: 0 0 15px rgba(139, 0, 139, 0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+    
+   
+    <h1 class="page-title">Your Student Details</h1>
+
+   
+    <div class="table-container">
+        {% if students %}
+        <table class="table table-bordered table-hover align-middle text-center">
+            <thead>
+                <tr>
+                    <th>Full Name</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Age</th>
+                    <th>Phone</th>
+                    <th>Department</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for student in students %}
+                <tr>
+                    <td>
+                        {% if student.stud_id.first_name %}
+                            {{ student.stud_id.first_name }} {{ student.stud_id.last_name }}
+                        {% else %}
+                            {{ student.stud_id.username }}
+                        {% endif %}
+                    </td>
+                    <td>{{ student.stud_id.username }}</td>
+                    <td>{{ student.stud_id.email }}</td>
+                    <td>{{ student.age }}</td>
+                    <td>{{ student.phone }}</td>
+                    <td>{{ student.department_id.department_name }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <p class="no-students">No students found in your department!</p>
+        {% endif %}
+
+        <div class="text-center mt-4">
+            <a href="{% url 'teacherpro' %}" class="btn btn-custom">Back</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

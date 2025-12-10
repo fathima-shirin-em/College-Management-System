@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eduva College</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #000;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ----------------Navbar---------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 0 10px magenta;
+}
+#h1 {
+  color: darkmagenta;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+.navbar li a {
+  text-decoration: none;
+  color: magenta;
+  padding: 10px 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.navbar li a:hover {
+  color: white;
+  text-shadow: 0 0 15px magenta;
+}
+
+/* ----------------Home Section---------------- */
+#home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 80px;
+  flex-wrap: wrap;
+  background: radial-gradient(circle at top left, #1a001a, #000);
+}
+
+.sel1 {
+  width: 45%;
+}
+#h2 {
+  color: magenta;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+.sel1 p {
+  color: white;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+.sel1 button {
+  background-color: darkmagenta;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  transition: 0.4s;
+}
+.in {
+  color: white;
+  text-decoration: none;
+}
+
+.sel1 button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px magenta, 0 0 50px magenta;
+  background: linear-gradient(135deg, #ff66ff, #b300b3);
+}
+
+/* Login & Signup Buttons */
+.sel2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background: #111;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px magenta;
+  width: 300px;
+}
+.sel2 h3 {
+  color: darkmagenta;
+  padding: 8px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.sel2 button {
+  width: 80%;
+  padding: 12px;
+  background: darkmagenta;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.sel2 button:hover {
+  background: magenta;
+  color: black;
+  box-shadow: 0 0 20px magenta;
+}
+.icons i {
+  padding: 8px;
+  margin-top: 10px;
+  color: magenta;
+  transition: 0.3s;
+}
+.icons i:hover {
+  color: white;
+  transform: scale(1.2);
+}
+
+.icons a{
+  text-decoration: none;
+}
+/* ----------------About Section---------------- */
+#about {
+  text-align: center;
+  padding: 100px 50px;
+  background: #0c0c0c;
+}
+#about h1 {
+  color: magenta;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+#about p {
+  font-size: 18px;
+  line-height: 1.9;
+  width: 80%;
+  margin: auto;
+  color: #e6e6e6;
+}
+#about p span {
+  color: magenta;
+  font-weight: bold;
+}
+
+/* ----------------Courses Section---------------- */
+#courses {
+  padding: 100px 50px;
+  background: #111;
+  text-align: center;
+}
+#courses h1 {
+  color: magenta;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.course-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.course-card {
+  background: #1a1a1a;
+  border: 1px solid magenta;
+  border-radius: 15px;
+  padding: 30px;
+  width: 250px;
+  transition: 0.4s;
+}
+.course-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px magenta;
+}
+.course-card h3 {
+  color: magenta;
+  margin-bottom: 15px;
+}
+.course-card p {
+  font-size: 15px;
+  color: white;
+  line-height: 1.6;
+}
+
+/* ----------------Design Section---------------- */
+#design {
+  padding: 100px 50px;
+  text-align: center;
+  background: #0b0b0b;
+}
+#design h1 {
+  color: magenta;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.design-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.design-box {
+  background: #1a1a1a;
+  width: 280px;
+  border-radius: 15px;
+  border: 1px solid magenta;
+  padding: 25px;
+  transition: 0.4s;
+}
+.design-box:hover {
+  box-shadow: 0 0 25px magenta;
+  transform: scale(1.05);
+}
+.design-box i {
+  font-size: 40px;
+  color: magenta;
+  margin-bottom: 15px;
+}
+
+/* ----------------Contact Section---------------- */
+#contact {
+  padding: 100px 50px;
+  background: #111;
+  text-align: center;
+}
+#contact h2 {
+  color: magenta;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+.contact-info {
+  text-align: left;
+  width: 300px;
+}
+.contact-info p, .contact-info li {
+  font-size: 16px;
+  color: #eee;
+  margin: 10px 0;
+}
+.form-icons i {
+  height: 2rem;
+  width: 2rem;
+  border: 2px solid magenta;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 18px;
+  line-height: 2rem;
+  color: magenta;
+  margin-right: 8px;
+  transition: 0.4s;
+}
+.form-icons i:hover {
+  background-color: magenta;
+  color: white;
+  box-shadow: 0 0 20px magenta;
+}
+.form-icons a{
+  text-decoration: none;
+}
+
+footer {
+  background: #0c0c0c;
+  color: #bbb;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 1px solid magenta;
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="navbar">
+    <h1 id="h1">Eduva College</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Home -->
+  <section id="home">
+    <div class="sel1">
+      <h2 id="h2">Welcome to Eduva College</h2>
+      <p>Where learning meets excellence! <span>Eduva College</span> stands as a beacon of quality education and innovation. From advanced labs to cultural festivals, from dynamic lectures to supportive mentors, Eduva shapes bright futures every day. Discover opportunities that inspire growth, creativity, and success.</p>
+      <button><a href="#about" style="color:white; text-decoration:none;">Explore More</a></button>
+    </div>
+    <div class="sel2">
+      <h3>Get in</h3>
+      
+      <button><a href="/login" class="in">Login</a></button>
+      
+      <button><a href="/home" class="in">Sign Up</a></button>
+      <div class="icons">
+       
+          <a href="https://www.instagram.com" target="_blank">
+              <i class="fa fa-instagram"></i>
+          </a>
+
+
+          <a href="https://twitter.com" target="_blank">
+              <i class="fa fa-twitter"></i>
+          </a>
+
+
+          <a href="https://mail.google.com/" target="_blank">
+              <i class="fa fa-google"></i>
+          </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h1>About Us</h1>
+    <p><span>Eduva College</span> is a premier institution committed to nurturing minds and inspiring innovation. Established with a vision to empower students through knowledge and ethics, Eduva has become synonymous with excellence in education. Our diverse range of programs offers students not just learning, but a journey towards holistic development.<br><br>
+    We pride ourselves on having an experienced faculty, modern digital classrooms, and a thriving campus environment. With a focus on research and skill-based education, we prepare students to excel in the competitive world.<br><br>
+    Our <span>hostel facilities</span> provide a safe and vibrant living space, encouraging community and personal growth. Eduva College continues to evolve as a center of excellence where tradition meets technology, and education transforms lives.</p>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses">
+    <h1>Our Courses</h1>
+    <div class="course-container">
+      <div class="course-card">
+        <h3>B.Sc Computer Science</h3>
+        <p>Explore cutting-edge technologies, programming, and innovation to build a strong tech career foundation.</p>
+      </div>
+      <div class="course-card">
+        <h3>B.Com</h3>
+        <p>Gain expertise in accounting, finance, and business management with a real-world approach to commerce.</p>
+      </div>
+      <div class="course-card">
+        <h3>B.Sc Microbiology</h3>
+        <p>Dive deep into the study of microorganisms and research advancements in health and environment.</p>
+      </div>
+      <div class="course-card">
+        <h3>B.Sc Biochemistry</h3>
+        <p>Study life’s chemistry through hands-on experiments and scientific analysis in modern laboratories.</p>
+      </div>
+      <div class="course-card">
+        <h3>BBA</h3>
+        <p>Develop leadership, entrepreneurship, and management skills with practical learning experiences.</p>
+      </div>
+      <div class="course-card">
+        <h3>English</h3>
+        <p>Learn about language and to the study, appreciation, and mastery of the English language and its literature. </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design -->
+  <section id="design">
+    <h1>Campus Design & Facilities</h1>
+    <div class="design-container">
+      <div class="design-box">
+        <i class="fa fa-university"></i>
+        <h3>Modern Campus</h3>
+        <p>Our stunning campus is equipped with smart classrooms, digital libraries, and innovation labs.</p>
+      </div>
+      <div class="design-box">
+        <i class="fa fa-bed"></i>
+        <h3>Hostel Facility</h3>
+        <p>Comfortable and secure hostel accommodation for both boys and girls with healthy food and Wi-Fi.</p>
+      </div>
+      <div class="design-box">
+        <i class="fa fa-flask"></i>
+        <h3>Research Labs</h3>
+        <p>State-of-the-art labs that encourage creativity, experimentation, and scientific discovery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <ul style="list-style:none; padding:0;">
+          <li><i class="fa fa-phone"></i> +91 8714490211</li>
+          <li><i class="fa fa-envelope"></i> eduva@gmail.com</li>
+          <li><i class="fa fa-map-marker"></i> City Center, Coimbatore</li>
+        </ul>
+        <div class="form-icons">
+          <a href="https://www.facebook.com" target="_blank">
+            <i class="fa fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <i class="fa fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/1234567890" target="_blank">
+            <i class="fa fa-whatsapp"></i>
+          </a>
+      </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Eduva College | All Rights Reserved
+  </footer>
+</div>
+</body>
+</html>
